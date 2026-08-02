@@ -17,10 +17,11 @@ frontend/dist/
 # =========================
 # VS Code
 # =========================
-.vscode/
 
 # =========================
 # Operating System Files
 # =========================
 .DS_Store
 Thumbs.db
+config.bat
+node_modules
