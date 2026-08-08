@@ -17,7 +17,6 @@ __pycache__/
 *.pyd
 
 # Environment variables
-.env
 *.env
 backend/.env
 backend-express/ml_service/.env
@@ -101,7 +100,6 @@ logs/
 # VS Code
 # =====================================================
 
-.vscode/
 
 
 # =====================================================
@@ -147,3 +145,4 @@ static/uploads/
 *.key
 credentials.json
 serviceAccount.json
+config.bat
